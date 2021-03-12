@@ -38,3 +38,4 @@ The following Linux commands were used in this deployment:
 
 The files in this repository were used to configure the network depicted below:
 
+![](https://github.com/MadelineXCyber/Unit-13-Automated-ELK-Stack-Deployment/blob/main/Diagrams/ELK%20Stack%20network%20config%20diagram.png)
