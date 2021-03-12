@@ -34,6 +34,7 @@ The following Linux commands were used in this deployment:
 - Linux commands - ELK Stack deployment
 
 
+
 ## SECTION 1: READ ME
 
 The files in this repository were used to configure the network depicted below:
