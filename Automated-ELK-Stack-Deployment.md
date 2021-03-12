@@ -38,4 +38,4 @@ The following Linux commands were used in this deployment:
 
 The files in this repository were used to configure the network depicted below:
 
-
+Diagrams/ELK Stack network config diagram.png
